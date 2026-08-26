@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelVerse - Blog de Jogos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Pixel<span>Verse</span></div>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Análises</a></li>
+                <li><a href="#">Notícias</a></li>
+                <li><a href="#">E-sports</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle">🌙 Modo Escuro</button>
+    </header>
+
+    <main class="container">
+        <section class="posts">
+            <article class="card">
+                <img src="https://picsum.photos/600/350?random=1" alt="Capa do Jogo">
+                <div class="card-content">
+                    <span class="tag">Análise</span>
+                    <h2>Os 5 melhores RPGs abertos de 2026</h2>
+                    <p>Exploramos os mundos mais imersivos, histórias envolventes e mecânicas que marcaram este ano...</p>
+                    <button class="btn-read">Ler mais</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://picsum.photos/600/350?random=2" alt="Capa do Jogo">
+                <div class="card-content">
+                    <span class="tag">Notícias</span>
+                    <h2>Novo console anunciado para o próximo ano</h2>
+                    <p>Rumores confirmados! A nova geração de hardware promete gráficos em 8K e tempo de carregamento zero...</p>
+                    <button class="btn-read">Ler mais</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="https://picsum.photos/600/350?random=3" alt="Capa do Jogo">
+                <div class="card-content">
+                    <span class="tag">E-sports</span>
+                    <h2>Mundial de League of Legends bate recorde de audiência</h2>
+                    <p>A grande final deste fim de semana superou a marca de milhões de espectadores simultâneos...</p>
+                    <button class="btn-read">Ler mais</button>
+                </div>
+            </article>
+        </section>
+
+        <aside class="sidebar">
+            <div class="widget">
+                <h3>Sobre o Blog</h3>
+                <p>O PixelVerse é o seu portal diário com as melhores novidades, reviews e curiosidades do mundo dos games.</p>
+            </div>
+            <div class="widget">
+                <h3>Newsletter</h3>
+                <p>Receba as notícias no seu e-mail:</p>
+                <form id="newsletter-form">
+                    <input type="email" id="email-input" placeholder="Seu e-mail..." required>
+                    <button type="submit">Inscrever</button>
+                </form>
+                <p id="form-message"></p>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 PixelVerse. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
